@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Hcahl+uy6uE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Рустам\\Desktop\\Курсова Рустам\\Курсова Рустам\\Anime Katalog\\Anime Katalog.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Рустам\\.nuget\\packages\\system.data.sqlite\\2.0.3\\system.data.sqlite.2.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

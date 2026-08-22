@@ -1,0 +1,21 @@
+E:\Anime Katalog\bin\Debug\net10.0-windows\Anime Katalog.exe
+E:\Anime Katalog\bin\Debug\net10.0-windows\Anime Katalog.deps.json
+E:\Anime Katalog\bin\Debug\net10.0-windows\Anime Katalog.runtimeconfig.json
+E:\Anime Katalog\bin\Debug\net10.0-windows\Anime Katalog.dll
+E:\Anime Katalog\bin\Debug\net10.0-windows\Anime Katalog.pdb
+E:\Anime Katalog\bin\Debug\net10.0-windows\System.Data.SQLite.dll
+E:\Anime Katalog\obj\Debug\net10.0-windows\Anime Katalog.csproj.AssemblyReference.cache
+E:\Anime Katalog\obj\Debug\net10.0-windows\Anime_Katalog.AnimeEditorForm.resources
+E:\Anime Katalog\obj\Debug\net10.0-windows\Anime_Katalog.AnimeItem.resources
+E:\Anime Katalog\obj\Debug\net10.0-windows\Anime_Katalog.AnimeKatalog.resources
+E:\Anime Katalog\obj\Debug\net10.0-windows\Anime Katalog.csproj.GenerateResource.cache
+E:\Anime Katalog\obj\Debug\net10.0-windows\Anime Katalog.GeneratedMSBuildEditorConfig.editorconfig
+E:\Anime Katalog\obj\Debug\net10.0-windows\Anime Katalog.AssemblyInfoInputs.cache
+E:\Anime Katalog\obj\Debug\net10.0-windows\Anime Katalog.AssemblyInfo.cs
+E:\Anime Katalog\obj\Debug\net10.0-windows\Anime Katalog.csproj.CoreCompileInputs.cache
+E:\Anime Katalog\obj\Debug\net10.0-windows\Anime Ka.3A2BDB8D.Up2Date
+E:\Anime Katalog\obj\Debug\net10.0-windows\Anime Katalog.dll
+E:\Anime Katalog\obj\Debug\net10.0-windows\refint\Anime Katalog.dll
+E:\Anime Katalog\obj\Debug\net10.0-windows\Anime Katalog.pdb
+E:\Anime Katalog\obj\Debug\net10.0-windows\Anime Katalog.genruntimeconfig.cache
+E:\Anime Katalog\obj\Debug\net10.0-windows\ref\Anime Katalog.dll
